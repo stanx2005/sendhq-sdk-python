@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sendhq"
+version = "0.2.0"
+description = "Official Python client for the SendHQ.app transactional email API"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = []
+authors = [{name = "SendHQ"}]
+urls = {Homepage = "https://sendhq.app/", Documentation = "https://sendhq.app/docs/"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+sendhq = ["py.typed"]
